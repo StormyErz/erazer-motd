@@ -108,3 +108,33 @@ table.list td.k { width: 105px; white-space: nowrap; }
 
 .links { margin-top: 10px; }
 .links b { margin: 0 8px; }
+/* ---------- LIVE tabs (pages filled in by the game server) ---------- */
+.side .lv { margin: 12px 10px 6px; padding-top: 10px; border-top: 1px solid #300; text-align: left; font: bold 9px Verdana, Arial, sans-serif; letter-spacing: 3px; color: #777; }
+.side .lv b { color: #3d5; }
+.t-top #rank, .t-rank #top { display: none; }
+.t-top #bt, .t-rank #br { color: #fff; background: #3a0000; background-image: linear-gradient(90deg, #7a0000 0%, rgba(0,0,0,0) 100%); border-left-color: #f33; }
+.t-top #bt span, .t-rank #br span { color: #fff; }
+.box:target { border-color: #eb2; box-shadow: 0 0 16px rgba(238,187,34,.4); }
+
+/* top 15 / contest tables: first row = titles, then places 1, 2, 3 in gold, silver, bronze */
+table.top { width: 100%; border-collapse: collapse; text-align: left; }
+table.top th { padding: 5px 6px; font: bold 10px Verdana, Arial, sans-serif; letter-spacing: 2px; color: #889; border-bottom: 1px solid #333; }
+table.top td { padding: 4px 6px; border-bottom: 1px solid #1c1c1c; }
+table.top tr:nth-child(odd) td { background: #151515; background: rgba(255,255,255,.03); }
+table.top td:first-child { width: 28px; text-align: center; font-weight: bold; color: #889; }
+table.top tr:nth-child(2) td:first-child, table.top tr:nth-child(2) td:first-child + td, .p1 { color: #ffd700 !important; }
+table.top tr:nth-child(3) td:first-child, table.top tr:nth-child(3) td:first-child + td, .p2 { color: #d0d0d0 !important; }
+table.top tr:nth-child(4) td:first-child, table.top tr:nth-child(4) td:first-child + td, .p3 { color: #cd7f32 !important; }
+
+/* rank: name, place, 8 tiles (number + label), hits by zone */
+.me { font-size: 22px; font-weight: bold; color: #fff; }
+.rk { display: inline-block; margin: 4px 0 10px; padding: 2px 14px; border: 1px solid #eb2; border-radius: 14px; color: #eb2; font-weight: bold; }
+.tile { display: inline-block; vertical-align: top; width: 23%; margin: 0 .5% 8px; padding: 8px 4px; text-align: center;
+	font-size: 10px; letter-spacing: 2px; color: #889;
+	background: #111; background: rgba(17,17,17,.75); border: 1px solid #333; border-radius: 8px; -webkit-box-sizing: border-box; box-sizing: border-box; }
+.tile b { display: block; font-size: 20px; letter-spacing: 0; }
+.tile.hl { border-color: #eb2; }
+.tile.hl b { color: #eb2; }
+table.zone { width: 100%; border-collapse: collapse; text-align: left; }
+table.zone th, table.zone td { padding: 5px 6px; border-bottom: 1px solid #222; }
+table.zone th { width: 22%; color: #fff; }
